@@ -1,0 +1,1 @@
+[![Donate](https://img.shields.io/badge/Quicksilver-Open--Collective--Donate-brightgreen)](https://opencollective.com/quicksilver)
