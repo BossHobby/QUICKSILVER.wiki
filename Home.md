@@ -4,5 +4,5 @@
 
 <img src="https://github.com/BossHobby/QUICKSILVER/blob/master/misc/Logo_fixed.png">
 
-## Quicksilver supports F404 and F411 fcs at present 01/22 
-we are working towards providing support for the F7 and H7 chips
+## Quicksilver initially supported F405 and F411 fcs, we are now also supporting F722, F745 and F765 fcs. 
+Work is ongoing to provide support for the H7 chip series.
